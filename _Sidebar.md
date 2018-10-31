@@ -11,3 +11,4 @@
 * [Testing](https://github.com/sathees07/Animal_recognition/wiki/testing)
 
 ## REFERENCE
+* [Reference 1](https://towardsdatascience.com/real-time-object-detection-with-tensorflow-detection-model-e7fd20421d5d)
