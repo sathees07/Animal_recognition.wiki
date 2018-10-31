@@ -1,5 +1,3 @@
-## TESTING 1
+## OBJECT_DETECTION-API
 
-**RECTANGLE NUMBER PLATE**
-
-* [TESSERACT OCR](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/TESSERACT_FOR_RECTANGLE)
+* [Introduction](https://github.com/sathees07/Animal_recognition/wiki/Introduction)
