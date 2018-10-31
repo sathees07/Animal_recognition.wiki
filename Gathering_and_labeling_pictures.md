@@ -1,3 +1,4 @@
+### 3. Gather and Label Pictures
 * Now that the TensorFlow Object Detection API is all set up and ready to go, we need to provide the images it will use to train a new detection classifier.
 
 #### 3a. Gather Pictures
