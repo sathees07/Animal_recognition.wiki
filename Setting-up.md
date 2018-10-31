@@ -46,7 +46,7 @@ Install the other necessary packages by issuing the following commands:
 #### 2d. Configure PYTHONPATH environment variable
 A PYTHONPATH variable must be created that points to the \models, \models\research, and \models\research\slim directories. Do this by issuing the following commands (from any directory):
 ```
-(tensorflow1) export PYTHONPATH=$PYTHONPATH:`pwd`:`pwd`/slim
+export PYTHONPATH=$PYTHONPATH:`pwd`:`pwd`/slim
 
 ```
 (Note: Every time the "tensorflow1" virtual environment is exited, the PYTHONPATH variable is reset and needs to be set up again.)
@@ -64,8 +64,8 @@ This creates a name_pb2.py file from every name.proto file in the \object_detect
 
 Finally, run the following commands from the C:\tensorflow1\models\research directory:
 ```
-(tensorflow1) C:\tensorflow1\models\research> python setup.py build
-(tensorflow1) C:\tensorflow1\models\research> python setup.py install
+(tensorflow1) :\tensorflow1\models\research> python setup.py build
+(tensorflow1) :\tensorflow1\models\research> python setup.py install
 ```
 
 #### 2f. Test TensorFlow setup to verify it works
